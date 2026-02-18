@@ -1,0 +1,24 @@
+{
+  "name": "@example-ecom/rest-client",
+  "version": "0.1.0",
+  "description": "HTTP client wrapper using request-promise with OAuth2 token propagation",
+  "main": "index.js",
+  "scripts": {
+    "test": "nyc mocha --recursive test/**/*.test.js",
+    "lint": "eslint lib/ test/"
+  },
+  "engines": { "node": ">=20.0.0" },
+  "dependencies": {
+    "@example-ecom/security": "file:../example-ecom-security-node",
+    "request": "2.88.2",
+    "request-promise": "4.2.6"
+  },
+  "devDependencies": {
+    "mocha": "9.2.2",
+    "chai": "4.3.7",
+    "sinon": "14.0.2",
+    "nock": "13.3.3",
+    "eslint": "7.32.0",
+    "nyc": "15.1.0"
+  }
+}
